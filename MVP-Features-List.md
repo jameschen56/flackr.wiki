@@ -21,7 +21,7 @@
 * Logged in users can edit comments on an image. 
 * Logged in users can delete comments on an image.
  
-## 5. Albumns (Bonus Features)
+## 5. Albums (Bonus Features)
 * All users can view albums.
 * Logged in users can view their own albumn 
 * Logged in users can create their own albumn
