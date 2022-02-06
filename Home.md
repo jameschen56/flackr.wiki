@@ -1,1 +1,1 @@
-Welcome to the flimmer wiki!
+Welcome to the flackr wiki!
